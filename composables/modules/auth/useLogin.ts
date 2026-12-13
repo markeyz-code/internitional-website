@@ -16,6 +16,9 @@ export const useLogin = () => {
   const resending = ref(false);
   const error = ref<string | null>(null);
   const otpError = ref<string | null>(null);
+  const rememberDevice = ref(false);
+  const DEVICE_TOKEN_KEY = 'medlabconvo_device_token';
+  const DEVICE_EXPIRY_KEY = 'medlabconvo_device_expires';
 
   const showApprovalModal = ref(false);
 
@@ -83,6 +86,9 @@ export const useLogin = () => {
         email: credentials.email,
         password: credentials.password,
         source: 'intern',
+        deviceToken: import.meta.client
+          ? localStorage.getItem(DEVICE_TOKEN_KEY) || undefined
+          : undefined,
       });
       const data = response?.data || response;
 
@@ -138,11 +144,27 @@ export const useLogin = () => {
     otpError.value = null;
 
     try {
-      const response = await authApi.verifyLoginOtp({ email, otp });
+      const response = await authApi.verifyLoginOtp({
+        email,
+        otp,
+        rememberDevice: rememberDevice.value,
+      });
       const data = response?.data || response;
 
       if (!data?.access_token) {
         throw new Error('Missing access token in server response.');
+      }
+
+      if (import.meta.client) {
+        if (data.deviceToken) {
+          localStorage.setItem(DEVICE_TOKEN_KEY, data.deviceToken);
+          if (data.deviceExpiresAt) {
+            localStorage.setItem(DEVICE_EXPIRY_KEY, data.deviceExpiresAt);
+          }
+        } else if (!rememberDevice.value) {
+          localStorage.removeItem(DEVICE_TOKEN_KEY);
+          localStorage.removeItem(DEVICE_EXPIRY_KEY);
+        }
       }
 
       stopAllTimers();
@@ -215,6 +237,7 @@ export const useLogin = () => {
     otpTimeRemaining,
     isOtpExpired,
     showApprovalModal,
+    rememberDevice,
     login,
     verifyOtp,
     resendOtp,

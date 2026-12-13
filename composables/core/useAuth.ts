@@ -86,6 +86,14 @@ export const useAuth = () => {
     userCookie.value = null;
 
     if (import.meta.client) {
+      const deviceToken = localStorage.getItem('medlabconvo_device_token');
+      if (deviceToken) {
+        import('@/api_factory/modules/auth')
+          .then(({ authApi }) => authApi.revokeDevice({ deviceToken }))
+          .catch(() => {});
+        localStorage.removeItem('medlabconvo_device_token');
+        localStorage.removeItem('medlabconvo_device_expires');
+      }
       localStorage.removeItem('intern_token');
       localStorage.removeItem('intern_user');
     }
