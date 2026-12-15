@@ -1,7 +1,7 @@
 <template>
-  <div class="min-h-screen bg-[#F6F8FB] lg:grid lg:grid-cols-[.92fr_1.08fr]">
+  <div class="min-h-screen bg-[#F6F8FB] lg:grid lg:grid-cols-[.92fr_1.08fr] lg:h-screen lg:overflow-hidden">
     <!-- Brand panel -->
-    <aside class="hidden lg:flex relative overflow-hidden bg-navy-950 p-10 xl:p-12 flex-col justify-between">
+    <aside class="hidden lg:flex relative overflow-hidden bg-navy-950 p-10 xl:p-12 flex-col justify-between lg:h-screen">
       <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=2000&auto=format&fit=crop" alt="Microscope" class="absolute inset-0 w-full h-full object-cover opacity-20" />
       <div class="absolute inset-0 navy-mesh"></div>
       <div class="absolute inset-0 brand-grid-light opacity-[0.08]"></div>
@@ -29,7 +29,7 @@
     </aside>
 
     <!-- Form panel -->
-    <main class="relative flex justify-center p-5 sm:p-8 lg:p-10 overflow-y-auto min-h-screen">
+    <main class="relative flex justify-center p-5 sm:p-8 lg:p-10 overflow-y-auto min-h-screen lg:min-h-0 lg:h-screen">
       <div class="absolute inset-0 brand-grid opacity-50 lg:hidden"></div>
       <div class="relative w-full max-w-2xl my-auto py-4">
         <div class="mb-5 flex items-center justify-center lg:hidden">
