@@ -110,7 +110,7 @@ export const useLogin = () => {
         setAuth(data.access_token, data.user || { email: credentials.email });
         fetchUserProfile().catch(() => {});
         showToast({ title: 'Welcome back!', message: 'Signed in successfully.', type: 'success' });
-        const redirect = (route.query.redirect as string) || '/dashboard/overview';
+        const redirect = (route.query.redirect as string) || (data.user?.role === 'MENTOR' ? '/dashboard/mentor' : '/dashboard/overview');
         await router.push(redirect);
         return data;
       }
@@ -177,7 +177,7 @@ export const useLogin = () => {
         type: 'success',
       });
 
-      const redirect = (route.query.redirect as string) || '/dashboard/overview';
+      const redirect = (route.query.redirect as string) || (data.user?.role === 'MENTOR' ? '/dashboard/mentor' : '/dashboard/overview');
       await router.push(redirect);
       return data;
     } catch (err: any) {

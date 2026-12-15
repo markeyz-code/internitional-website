@@ -12,7 +12,7 @@
               MedLabConvo · InternTional
             </div>
             <h1 class="mt-6 font-display text-[44px] leading-[.98] sm:text-6xl lg:text-[72px] font-bold tracking-tight text-navy-950">
-              Practise with<br><span class="bg-gradient-to-r from-brand to-teal-500 bg-clip-text text-transparent">confidence.</span><br>Grow with intent.
+              Practise with<br><span class="text-teal-500">confidence.</span><br>Grow with intent.
             </h1>
             <p class="mt-6 text-base sm:text-lg leading-relaxed text-navy-500 max-w-xl">
               A verified professional home for MLS interns and practising scientists — clinical resources, mentorship and career opportunities in one focused workspace.
@@ -138,7 +138,7 @@
 
     <!-- How it works -->
     <section class="relative overflow-hidden bg-navy-950 py-20 lg:py-28">
-      <div class="absolute inset-0 brand-grid opacity-[0.08]"></div>
+      <div class="absolute inset-0 brand-grid-light opacity-[0.08]"></div>
       <div class="absolute -left-24 top-10 w-80 h-80 rounded-full bg-brand-500/20 blur-3xl"></div>
       <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
         <div>

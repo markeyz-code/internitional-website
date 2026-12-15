@@ -12,5 +12,13 @@ export const mentorsApi = {
   /** Get current user mentorship status */
   getMyStatus(application: string) {
     return GATEWAY_ENDPOINT_WITH_AUTH.get(`/mentorship/my-status?application=${application}`);
+  },
+  /** Mentor application categories */
+  getCategories() {
+    return cachedGet('/mentorship/categories/all');
+  },
+  /** Current user's mentor profile */
+  getMyProfile() {
+    return GATEWAY_ENDPOINT_WITH_AUTH.get('/mentorship/mentor-profile');
   }
 };

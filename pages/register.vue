@@ -4,11 +4,11 @@
     <aside class="hidden lg:flex relative overflow-hidden bg-navy-950 p-10 xl:p-12 flex-col justify-between">
       <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=2000&auto=format&fit=crop" alt="Microscope" class="absolute inset-0 w-full h-full object-cover opacity-20" />
       <div class="absolute inset-0 navy-mesh"></div>
-      <div class="absolute inset-0 brand-grid opacity-[0.08]"></div>
+      <div class="absolute inset-0 brand-grid-light opacity-[0.08]"></div>
       <div class="relative z-10 flex items-center justify-between">
         <NuxtLink to="/" class="flex items-center gap-3">
-          <BrandLogo variant="white" class="h-9" />
-          <span class="font-display text-xl font-bold text-white">InternTional<span class="text-teal-400">.</span></span>
+          <BrandLogo variant="white" class="h-12" />
+          <PlatformLogo variant="white" class="h-6" />
         </NuxtLink>
         <span class="rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-[0.16em] text-white/60">Professional application</span>
       </div>
@@ -34,8 +34,8 @@
       <div class="relative w-full max-w-2xl my-auto py-4">
         <div class="mb-5 flex items-center justify-center lg:hidden">
           <NuxtLink to="/" class="flex items-center gap-2.5">
-            <BrandLogo variant="brand" class="h-8" />
-            <span class="font-display text-lg font-bold text-navy-950">InternTional<span class="text-teal-500">.</span></span>
+            <BrandLogo variant="brand" class="h-10" />
+            <PlatformLogo class="h-5" />
           </NuxtLink>
         </div>
 
@@ -218,6 +218,7 @@
                 Sign in
               </NuxtLink>
             </p>
+            <p class="mt-2 text-xs text-navy-400">Want to mentor instead? <NuxtLink to="/mentor-apply" class="font-bold text-brand">Apply as a mentor</NuxtLink></p>
           </div>
         </div>
         </div>

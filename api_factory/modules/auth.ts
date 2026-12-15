@@ -17,6 +17,27 @@ export const authApi = {
     return GATEWAY_ENDPOINT.post('/auth/register', data);
   },
 
+  /** Register a mentor application. */
+  registerMentor(data: {
+    firstName: string;
+    lastName: string;
+    email: string;
+    password: string;
+    areaOfInterest: string;
+    professionalTitle?: string;
+    organization?: string;
+    yearsExperience?: string | number;
+    linkedin?: string;
+    bio?: string;
+    country?: string;
+    phoneNumber?: string;
+    verificationFileUrl: string;
+    verificationDocumentType?: string;
+    application?: 'universe' | 'interntional';
+  }) {
+    return GATEWAY_ENDPOINT.post('/auth/mentor-register', data);
+  },
+
   /** Login – validates credentials, triggers OTP */
   login(data: { email: string; password: string; source?: string; deviceToken?: string }) {
     return GATEWAY_ENDPOINT.post('/auth/login', data);
