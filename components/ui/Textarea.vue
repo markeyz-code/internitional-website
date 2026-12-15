@@ -1,6 +1,6 @@
 <template>
   <div class="space-y-1">
-    <label v-if="label" :for="id" class="block text-sm font-medium text-navy-700">
+    <label v-if="label" :for="id" class="block text-[11px] font-extrabold uppercase tracking-[0.1em] text-navy-600">
       {{ label }} <span v-if="required" class="text-red-500">*</span>
     </label>
     <div class="relative">
@@ -8,7 +8,7 @@
         :id="id"
         :value="modelValue"
         @input="$emit('update:modelValue', ($event.target as HTMLTextAreaElement).value)"
-        class="block w-full rounded border border-navy-200 bg-white px-4 py-2.5 text-sm text-navy-950 placeholder-navy-300 focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand transition-colors disabled:opacity-50 disabled:bg-[#F6F8FB] resize-y"
+        class="block w-full rounded-xl border border-navy-100 bg-[#FBFCFE] px-4 py-3 text-[14px] text-navy-950 placeholder-navy-300 transition-all focus:border-brand focus:bg-white focus:outline-none focus:ring-4 focus:ring-brand/10 disabled:opacity-50 disabled:bg-[#F6F8FB] resize-y"
         :placeholder="placeholder"
         :required="required"
         :disabled="disabled"

@@ -91,6 +91,59 @@ export const useRegister = () => {
     }
   };
 
+  const registerMentor = async (payload: {
+    firstName: string;
+    lastName: string;
+    email: string;
+    password: string;
+    areaOfInterest: string;
+    professionalTitle?: string;
+    organization?: string;
+    yearsExperience?: string | number;
+    linkedin?: string;
+    bio?: string;
+    country?: string;
+    phoneNumber?: string;
+    verificationDocumentType?: string;
+    file: File;
+    application: 'universe' | 'interntional';
+  }) => {
+    loading.value = true;
+    uploadProgress.value = 0;
+    error.value = null;
+    try {
+      const verificationFileUrl = await uploadVerificationFile(payload.file);
+      const { data } = await authApi.registerMentor({
+        firstName: payload.firstName,
+        lastName: payload.lastName,
+        email: payload.email,
+        password: payload.password,
+        areaOfInterest: payload.areaOfInterest,
+        professionalTitle: payload.professionalTitle,
+        organization: payload.organization,
+        yearsExperience: payload.yearsExperience,
+        linkedin: payload.linkedin,
+        bio: payload.bio,
+        country: payload.country,
+        phoneNumber: payload.phoneNumber,
+        verificationDocumentType: payload.verificationDocumentType,
+        verificationFileUrl,
+        application: payload.application,
+      });
+      showToast({
+        title: 'Mentor Application Submitted',
+        message: 'Your mentor profile is pending manual approval.',
+        type: 'success',
+      });
+      return data;
+    } catch (err: any) {
+      error.value = err?.data?.message || err?.response?.data?.message || err?.message || 'Mentor application failed. Please try again.';
+      return null;
+    } finally {
+      loading.value = false;
+    }
+  };
+
   const sendOtp = async (email: string, firstName: string, source: string) => {
     loading.value = true;
     error.value = null;
@@ -121,5 +174,5 @@ export const useRegister = () => {
     }
   };
 
-  return { loading, uploadProgress, error, register, sendOtp, verifyOtp };
+  return { loading, uploadProgress, error, register, registerMentor, sendOtp, verifyOtp };
 };

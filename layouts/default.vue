@@ -8,6 +8,7 @@
           A verified Medical Laboratory Science professional community
         </p>
         <div class="hidden sm:flex items-center gap-6 text-[10px] sm:text-[11px] font-medium">
+          <NuxtLink to="/mentor-apply" class="font-semibold text-white/85 hover:text-white transition-colors">Become a mentor</NuxtLink>
           <span>Applications reviewed in 24–48 hours</span>
           <a href="mailto:support@medlabconvo.com" class="hover:text-white transition-colors">support@medlabconvo.com</a>
         </div>
@@ -19,11 +20,9 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="h-[76px] flex items-center justify-between gap-6">
           <NuxtLink to="/" class="flex items-center gap-3 shrink-0 group" aria-label="InternTional home">
-            <BrandLogo variant="brand" class="h-8 group-hover:opacity-80 transition-opacity" />
-            <span class="hidden sm:block h-7 w-px bg-navy-100"></span>
-            <span class="hidden sm:block font-display text-xl font-bold tracking-tight text-navy-950">
-              InternTional<span class="text-teal-500">.</span>
-            </span>
+            <BrandLogo variant="brand" class="h-8 sm:h-12 group-hover:opacity-80 transition-opacity" />
+            <span class="hidden sm:block h-8 w-px bg-navy-100"></span>
+            <PlatformLogo class="h-4 sm:h-6" />
           </NuxtLink>
 
           <nav class="hidden lg:flex items-center gap-1 rounded-full border border-navy-100 bg-white/70 p-1.5 shadow-sm">
@@ -40,7 +39,7 @@
 
           <div class="flex items-center gap-2 sm:gap-3">
             <template v-if="isLoggedIn">
-              <NuxtLink to="/dashboard/overview" class="btn-primary !px-5 !py-2.5 !text-[13px]">
+              <NuxtLink to="/dashboard/overview" class="btn-primary !hidden sm:!inline-flex !px-5 !py-2.5 !text-[13px]">
                 Dashboard
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-6-6 6 6-6 6"/></svg>
               </NuxtLink>
@@ -49,7 +48,7 @@
               <NuxtLink to="/login" class="hidden sm:block px-4 py-2 text-[13px] font-bold text-navy-600 hover:text-brand transition-colors">
                 Sign in
               </NuxtLink>
-              <NuxtLink to="/register" class="btn-primary !px-5 !py-2.5 !text-[13px]">
+              <NuxtLink to="/register" class="btn-primary !hidden sm:!inline-flex !px-5 !py-2.5 !text-[13px]">
                 Apply now
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-6-6 6 6-6 6"/></svg>
               </NuxtLink>
@@ -88,8 +87,12 @@
             >
               {{ item.label }}
             </NuxtLink>
+            <NuxtLink to="/mentor-apply" @click="mobileMenuOpen = false" class="px-4 py-3 rounded-xl text-sm font-semibold text-navy-700 hover:bg-brand-50 hover:text-brand transition-colors text-center">Become a mentor</NuxtLink>
             <NuxtLink v-if="isLoggedIn" to="/dashboard/overview" @click="mobileMenuOpen = false" class="px-4 py-3 rounded-xl text-sm font-bold bg-brand text-white text-center">Dashboard</NuxtLink>
-            <NuxtLink v-else to="/login" @click="mobileMenuOpen = false" class="px-4 py-3 rounded-xl text-sm font-bold bg-navy-50 text-navy-900 text-center">Sign in</NuxtLink>
+            <template v-else>
+              <NuxtLink to="/login" @click="mobileMenuOpen = false" class="px-4 py-3 rounded-xl text-sm font-bold bg-navy-50 text-navy-900 text-center">Sign in</NuxtLink>
+              <NuxtLink to="/register" @click="mobileMenuOpen = false" class="px-4 py-3 rounded-xl text-sm font-bold bg-brand text-white text-center">Apply now</NuxtLink>
+            </template>
           </nav>
         </div>
       </transition>
@@ -101,14 +104,14 @@
 
     <!-- Footer -->
     <footer class="relative overflow-hidden bg-navy-950 text-white">
-      <div class="absolute inset-0 brand-grid opacity-[0.06]"></div>
+      <div class="absolute inset-0 brand-grid-light opacity-[0.06]"></div>
       <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-brand-500/20 blur-3xl"></div>
       <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
           <div class="lg:col-span-5">
             <div class="flex items-center gap-3 mb-6">
-              <BrandLogo variant="white" class="h-9" />
-              <span class="font-display text-xl font-bold">UniVerse<span class="text-teal-400">.</span></span>
+              <BrandLogo variant="white" class="h-12" />
+              <PlatformLogo variant="white" class="h-6" />
             </div>
             <h3 class="font-display text-2xl md:text-3xl font-bold leading-tight max-w-sm">
               The professional home for the next generation of laboratory leaders.
@@ -130,6 +133,7 @@
               <li><NuxtLink to="/dashboard/vault" class="hover:text-white transition-colors">The Vault</NuxtLink></li>
               <li><NuxtLink to="/mentorship" class="hover:text-white transition-colors">Find a mentor</NuxtLink></li>
               <li><NuxtLink to="/career" class="hover:text-white transition-colors">Career board</NuxtLink></li>
+              <li><NuxtLink to="/mentor-apply" class="hover:text-white transition-colors">Become a mentor</NuxtLink></li>
             </ul>
           </div>
 

@@ -28,11 +28,11 @@
       <!-- Logo Area -->
       <div class="h-16 flex items-center px-6 border-b border-white/10 relative overflow-hidden" :class="isSidebarCollapsed ? 'lg:justify-center lg:px-0' : ''">
         <NuxtLink to="/dashboard/overview" class="flex items-center gap-3 relative z-10" @click="isMobileSidebarOpen = false">
-          <BrandLogo variant="white" class="h-7 shrink-0" :class="isSidebarCollapsed ? 'lg:hidden' : ''" />
+          <BrandLogo variant="white" class="h-8 shrink-0" :class="isSidebarCollapsed ? 'lg:hidden' : ''" />
           <div v-if="isSidebarCollapsed" class="hidden lg:flex w-8 h-8 rounded-xl bg-brand items-center justify-center shadow-sm shrink-0">
             <Sparkles class="w-4 h-4 text-white" />
           </div>
-          <span :class="isSidebarCollapsed ? 'lg:hidden' : ''" class="text-lg font-bold text-white tracking-tight">InternTional</span>
+          <PlatformLogo variant="white" class="h-5" :class="isSidebarCollapsed ? 'lg:hidden' : ''" />
         </NuxtLink>
       </div>
       
@@ -43,6 +43,10 @@
           <NuxtLink to="/dashboard/overview" class="nav-item group" active-class="active-nav" @click="isMobileSidebarOpen = false" :title="isSidebarCollapsed ? 'Overview' : ''">
             <div class="nav-icon"><LayoutDashboard class="w-4 h-4 shrink-0" /></div>
             <span :class="isSidebarCollapsed ? 'lg:hidden' : ''" class="font-medium text-sm">Overview</span>
+          </NuxtLink>
+          <NuxtLink v-if="user?.role === 'MENTOR'" to="/dashboard/mentor" class="nav-item group" active-class="active-nav" @click="isMobileSidebarOpen = false" :title="isSidebarCollapsed ? 'Mentor Hub' : ''">
+            <div class="nav-icon"><UserCheck class="w-4 h-4 shrink-0" /></div>
+            <span :class="isSidebarCollapsed ? 'lg:hidden' : ''" class="font-medium text-sm">Mentor Hub</span>
           </NuxtLink>
           <NuxtLink to="/dashboard/vault" class="nav-item group" active-class="active-nav" @click="isMobileSidebarOpen = false" :title="isSidebarCollapsed ? 'The Vault' : ''">
             <div class="nav-icon"><Folder class="w-4 h-4 shrink-0" /></div>

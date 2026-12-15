@@ -206,6 +206,7 @@
         <div class="flex justify-center gap-4">
           <NuxtLink to="/register" class="px-8 py-3 bg-white text-navy-950 rounded-lg font-bold hover:bg-navy-50 transition-colors">Apply for Access</NuxtLink>
           <NuxtLink to="/pricing" class="px-8 py-3 bg-transparent border border-white text-white rounded-lg font-bold hover:bg-white/10 transition-colors">View Plans</NuxtLink>
+          <NuxtLink to="/mentor-apply" class="px-8 py-3 bg-teal-500 text-white rounded-lg font-bold hover:bg-teal-600 transition-colors">Become a mentor</NuxtLink>
         </div>
       </div>
     </section>

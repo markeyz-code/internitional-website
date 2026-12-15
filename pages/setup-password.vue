@@ -5,7 +5,8 @@
       <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=2000&auto=format&fit=crop" alt="Global Laboratory" class="absolute inset-0 w-full h-full object-cover" />
       <div class="absolute inset-0 bg-[#0B253A]/90 flex flex-col justify-between p-12">
         <NuxtLink to="/">
-          <BrandLogo variant="white" class="h-10" />
+          <BrandLogo variant="white" class="h-12" />
+          <PlatformLogo variant="white" class="h-6" />
         </NuxtLink>
         <div class="text-white space-y-4 max-w-md">
           <h2 class="text-4xl font-medium leading-tight">Welcome to the global ecosystem.</h2>
@@ -20,6 +21,7 @@
         <div class="mb-10 lg:hidden text-center">
           <NuxtLink to="/">
             <BrandLogo variant="brand" class="h-8 mx-auto mb-2" />
+            <PlatformLogo class="h-4 mx-auto mb-2" />
           </NuxtLink>
         </div>
         

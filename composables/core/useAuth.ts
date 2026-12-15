@@ -125,6 +125,7 @@ export const useAuth = () => {
   const isIntern = computed(() => user.value?.role === 'INTERN_MEMBER');
   const isAlumni = computed(() => user.value?.role === 'ALUMNI_MEMBER');
   const isSuperAdmin = computed(() => user.value?.role === 'SUPER_ADMIN');
+  const isMentor = computed(() => user.value?.role === 'MENTOR');
 
   const getToken = () => {
     if (token.value) return token.value;
@@ -141,6 +142,7 @@ export const useAuth = () => {
     isIntern,
     isAlumni,
     isSuperAdmin,
+    isMentor,
     initAuth,
     setAuth,
     clearAuth,
