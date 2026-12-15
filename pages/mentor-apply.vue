@@ -1,6 +1,6 @@
 <template>
-  <div class="min-h-screen bg-[#F7FAFC] lg:grid lg:grid-cols-[.86fr_1.14fr]">
-    <aside class="hidden lg:flex relative overflow-hidden bg-navy-950 p-10 xl:p-12 flex-col justify-between">
+  <div class="min-h-screen bg-[#F7FAFC] lg:grid lg:grid-cols-[.86fr_1.14fr] lg:h-screen lg:overflow-hidden">
+    <aside class="hidden lg:flex relative overflow-hidden bg-navy-950 p-10 xl:p-12 flex-col justify-between lg:h-screen">
       <img src="https://images.unsplash.com/photo-1579154204601-52ee6c23b202?q=80&w=2000&auto=format&fit=crop" alt="Laboratory mentors" class="absolute inset-0 h-full w-full object-cover opacity-15" />
       <div class="absolute inset-0 navy-mesh"></div>
       <div class="absolute inset-0 brand-grid-light opacity-[0.10]"></div>
@@ -27,7 +27,7 @@
       </div>
     </aside>
 
-    <main class="relative flex justify-center p-5 sm:p-8 lg:p-10">
+    <main class="relative flex justify-center p-5 sm:p-8 lg:p-10 lg:h-screen lg:overflow-y-auto">
       <div class="absolute inset-0 brand-grid opacity-50 lg:hidden"></div>
       <div class="relative w-full max-w-3xl my-auto py-4">
         <div class="mb-5 flex items-center justify-center lg:hidden">
