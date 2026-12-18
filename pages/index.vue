@@ -570,7 +570,7 @@
 
     <!-- Final CTA Banner -->
     <section class="relative py-24 px-4 sm:px-6 lg:px-8 bg-navy-950 overflow-hidden">
-      <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?q=80&w=2000&auto=format&fit=crop" alt="Lab Test Tubes" class="absolute inset-0 w-full h-full object-cover opacity-20" />
+      <img src="/team-photos/team-microscope-group.jpg" alt="Lab Test Tubes" class="absolute inset-0 w-full h-full object-cover opacity-20" />
       <div class="absolute inset-0 bg-navy-950/80"></div>
       <div class="relative z-10 max-w-4xl mx-auto text-center space-y-8">
         <h2 class="text-3xl md:text-5xl font-bold text-white tracking-tight">Ready to elevate your internship?</h2>
@@ -639,7 +639,7 @@ useSeoMeta({
   description: 'The premier ecosystem and digital community for Medical Laboratory Science interns and practicing professionals.',
   ogTitle: 'InternTional - Medical Laboratory Science Intern & Professional Community',
   ogDescription: 'The premier ecosystem and digital community for Medical Laboratory Science interns and practicing professionals.',
-  ogImage: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=2000&auto=format&fit=crop',
+  ogImage: '/team-photos/team-microscope-group.jpg',
   twitterCard: 'summary_large_image',
 })
 

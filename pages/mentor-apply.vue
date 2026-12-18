@@ -1,7 +1,7 @@
 <template>
   <div class="min-h-screen bg-[#F7FAFC] lg:grid lg:grid-cols-[.86fr_1.14fr] lg:h-screen lg:overflow-hidden">
     <aside class="hidden lg:flex relative overflow-hidden bg-navy-950 p-10 xl:p-12 flex-col justify-between lg:h-screen">
-      <img src="https://images.unsplash.com/photo-1579154204601-52ee6c23b202?q=80&w=2000&auto=format&fit=crop" alt="Laboratory mentors" class="absolute inset-0 h-full w-full object-cover opacity-15" />
+      <img src="/team-photos/team-microscope-group.jpg" alt="Laboratory mentors" class="absolute inset-0 h-full w-full object-cover opacity-15" />
       <div class="absolute inset-0 navy-mesh"></div>
       <div class="absolute inset-0 brand-grid-light opacity-[0.10]"></div>
       <div class="relative z-10 flex items-center justify-between">
