@@ -2,7 +2,7 @@
   <div class="min-h-screen bg-[#F6F8FB] lg:grid lg:grid-cols-[.92fr_1.08fr] lg:h-screen lg:overflow-hidden">
     <!-- Brand panel -->
     <aside class="hidden lg:flex relative overflow-hidden bg-navy-950 p-10 xl:p-12 flex-col justify-between lg:h-screen">
-      <img src="/team-photos/team-microscope-group.jpg" alt="Microscope" class="absolute inset-0 w-full h-full object-cover opacity-20" />
+      <img src="/team-photos/team-pipette.jpg" alt="Microscope" class="absolute inset-0 w-full h-full object-cover opacity-20" />
       <div class="absolute inset-0 navy-mesh"></div>
       <div class="absolute inset-0 brand-grid-light opacity-[0.08]"></div>
       <div class="relative z-10 flex items-center justify-between">
