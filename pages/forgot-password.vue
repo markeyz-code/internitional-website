@@ -2,7 +2,7 @@
   <div class="min-h-screen bg-white flex">
     <!-- Image Side (Hidden on mobile) -->
     <div class="hidden lg:block lg:w-1/2 relative bg-navy-50">
-      <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=2000&auto=format&fit=crop" alt="Laboratory" class="absolute inset-0 w-full h-full object-cover" />
+      <img src="/team-photos/team-microscope-group.jpg" alt="Laboratory" class="absolute inset-0 w-full h-full object-cover" />
       <div class="absolute inset-0 bg-brand/90 flex flex-col justify-between p-12">
         <NuxtLink to="/">
           <BrandLogo variant="white" class="h-12" />
